@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: aliceblue;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(237, 234, 234);
+    display: grid;
+    gap: 10px;
+    padding: 10px;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 70px 1fr 1fr;
+    grid-template-areas: "header header header"
+                         "section section section"
+                         "div1 div2 div3"
+    ;    
+    
+                          
+}
+header{
+    background-color: rgb(63, 26, 83);
+    grid-area: header;
+     border-radius: 50px;
+     padding-left: 40px;
+     box-shadow: 10px 10px 20px black;
+     text-align: center;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     
+}
+header h1{
+     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+     font-size: 55px;
+     font-weight: lighter;
+     background-image: url(https://i.pinimg.com/originals/14/e9/c1/14e9c1fa08891b41f23b7cdd02904c0e.gif);
+     border-radius: 50px;
+     
+
+}
+section{
+    background-image: url(https://media.istockphoto.com/id/935746242/photo/mata-atlantica-atlantic-forest-in-brazil.webp?a=1&b=1&s=612x612&w=0&k=20&c=uC-HaBg3LIQ9Vu6dLeOZFyYIeIqQojMiR6ufoh6CRFs=);
+    
+    grid-area: section;
+   border-radius: 50px;
+     padding-left: 40px;
+     box-shadow: 10px 10px 20px black;
+
+}
+#div1{
+    grid-area: div1;
+    background-image: url(https://images.unsplash.com/photo-1552410260-0fd9b577afa6?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8bGlvbnxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=600);
+        background-size: cover;
+    background-position: center;
+    border-radius: 50px;
+     padding-left: 40px;
+     box-shadow: 10px 10px 20px black;
+}
+#div2{
+    background-image: url(https://media.istockphoto.com/id/2165391545/photo/profile-portrait-of-a-white-tiger.webp?a=1&b=1&s=612x612&w=0&k=20&c=64DgJDu2ozEVTGsBVOchxlL7Mldzdp46Eyu-Lhyujpc=);
+    grid-area: div2;
+    background-size: cover;
+    background-position: center;
+    border-radius: 50px;
+     padding-left: 40px;
+      box-shadow: 10px 10px 20px black;
+
+}
+#div3{
+    grid-area: div3;
+    background-image: url(https://media.istockphoto.com/id/2193575136/photo/black-jaguar.webp?a=1&b=1&s=612x612&w=0&k=20&c=WyqD2xpKQECqOZvrmGw5buacJa2_eA8Sy-PF-vXPJgE=);
+    background-size: cover;
+    background-position: center;
+    border-radius: 50px;
+     padding-left: 40px;
+     box-shadow: 10px 10px 20px black;
+}
